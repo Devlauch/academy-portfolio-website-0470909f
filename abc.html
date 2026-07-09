@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My ddddddddPortfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <div class="logo">Your Name</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Pddddddrojects</a></li>
+      <li><a href="#contact">Contddddact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <h1>Hi, I'm Your Name</h1>
+    <p>Full Stack Developer | React | Node.js</p>
+    <a href="#projects" class="cta-btn">View My Work</a>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>Description of the project goes here.</p>
+        <a href="#">View Project →</a>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>Another project description here.</p>
+        <a href="#">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@fed.com</p>
+    <a href="https://github.com/yourusername">GitHub</a>
+  </section>
+</body>
+</html>
+/* Add to style.css */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0969da;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #0969da;
+}
